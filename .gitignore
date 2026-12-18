@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+*.key
+*.pem
+dist/
+build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.app/
